@@ -13,3 +13,11 @@
 readings = [1.0, 1.0, 0.9, 0.4, 0.3, 3.8, 2.1, 1.1, 1.0]
 total = 0
 # TODO：for 迴圈累加，再算平均
+for current_read in readings:
+    total += current_read
+average = total/len(readings)
+print(
+    f"total:{total}",
+    f"average:{total/len(readings):.2f}",
+    sep="\n"
+)

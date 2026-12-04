@@ -13,3 +13,5 @@
 text = input("請輸入撞擊門檻（g）：")
 # TODO：把 text 轉成數字 th，再印出結果
 # 想一想：直接用 text * 2 會發生什麼事？
+basic_threshold = float(text)
+print(f"門檻設為{basic_threshold} g，兩倍是 {basic_threshold * 2} g")

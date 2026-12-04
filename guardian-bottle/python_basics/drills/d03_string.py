@@ -10,7 +10,14 @@
 # 不用接任何零件，Thonny 右下角選 Local Python 3 就能跑。
 # 做完存檔。做完 D05、D10 各上傳一次到 groups/你們組/（見 drills/README.md）。
 
+from annotated_types import Len
+
+
 state = "跌倒"
 beep = "嗶"
 # TODO 1：msg = "警報：偵測到" + ...
 # TODO 2：印出 msg 和它的長度
+msg = "警報：偵測到" + state + "!" + beep*3
+msg_length = len(msg)
+print(msg)
+print(f"message length:{msg_length}")

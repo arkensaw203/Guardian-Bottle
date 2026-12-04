@@ -14,4 +14,10 @@
 
 battery = 100
 hours = 0
+use_per_hour = 7
 # TODO：while battery >= 20: ...
+while battery >= 20:
+    battery -= use_per_hour
+    hours += 1 
+    print(f"第{hours}小時:{battery}%")
+print(f"撐了{hours}小時要充電了啦")

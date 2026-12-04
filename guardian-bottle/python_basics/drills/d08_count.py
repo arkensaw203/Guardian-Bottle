@@ -11,10 +11,13 @@
 # 不用接任何零件，Thonny 右下角選 Local Python 3 就能跑。
 # 做完存檔。做完 D05、D10 各上傳一次到 groups/你們組/（見 drills/README.md）。
 
-readings = [1.0, 1.0, 0.9, 0.4, 0.3, 3.8, 2.1, 1.1, 1.0]
+numbers = [1.0, 1.0, 0.9, 0.4, 0.3, 3.8, 2.1, 1.1, 1.0]
 TH = 2.0
 count = 0
-for i, m in enumerate(readings, 1):
+for list_value_position, info_value in enumerate(numbers, 1):
     # TODO：超過 TH 就 count 加 1 並印出位置
-    pass
+    if info_value > TH:
+        count += 1
+        print(f"第{list_value_position}筆：{info_value} g")
 # TODO：印出總次數
+print(f"撞擊共 {count} 次")

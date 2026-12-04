@@ -15,6 +15,10 @@
 # 做完存檔。做完 D05、D10 各上傳一次到 groups/你們組/（見 drills/README.md）。
 
 angles = [10, 45, 80, 30, 61]
-for a in angles:
-    # TODO：用 if / elif / else 分三級
-    pass
+for current_angle in angles:
+    if current_angle <= 30:
+        print(f"{current_angle}度 站好")
+    elif current_angle <= 60:
+        print(f"{current_angle}度 傾斜")
+    else:
+        print(f"{current_angle}度 倒下")

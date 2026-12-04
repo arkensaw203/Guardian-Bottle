@@ -13,3 +13,9 @@
 
 readings = [1.0, 1.0, 0.9, 0.4, 0.3, 3.8, 2.1, 1.1, 1.0]
 # TODO：用 readings[0]、readings[-1]、len、max、min
+print(
+    f"第一筆{readings[0]}，最後一筆{readings[-1]}",
+    f"共{len(readings)}筆",
+    f"最多{max(readings)},最少{min(readings)}",
+    sep="\n"
+)
